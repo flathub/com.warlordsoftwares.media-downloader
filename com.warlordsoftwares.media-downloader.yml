@@ -127,4 +127,4 @@ modules:
     sources:
       - type: archive
         url: https://warlordsoftwares.com/static/app_builds/flatpak/FLATPAK_YOUTUBE-DL-PRO.tar.gz
-        sha256: d4e95a6cc65f391c6a7d76fea016c8215628e20107b3750a48c5b9b25aa7d3ed
+        sha256: f64ce3cf21b39da0ea305958b212b96311f170ff69bccda872ff9d948de33bf2
